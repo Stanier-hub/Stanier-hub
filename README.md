@@ -10,10 +10,6 @@ Sou um **Programador Fullstack** com experiência em diversas tecnologias e fram
 - **Docker** para containerização e gerenciamento de ambientes.
 - **MySQL & PostgreSQL** para gerenciamento de banco de dados.
 
-## Projetos em Destaque
-
-- [Arquivex.com](https://arquivex.com)
-
 ## Contato
 
 - **LinkedIn**: [Stanier Alves Gomes Junior](https://www.linkedin.com/in/stanier-alves-gomes-junior-63841a199/)
