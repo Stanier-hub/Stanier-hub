@@ -48,15 +48,53 @@ Na AWS: EC2, S3, RDS, Load Balancer, Lambda, CloudWatch e EventBridge.
 
 ## Experiência
 
-| Período | Empresa | Atuação |
-| --- | --- | --- |
-| 2024 até hoje | Doutor-IE, Inteligência Automotiva | Desenvolvedor Full Stack, com Laravel, Flutter e Python |
-| 2021 até hoje | Medcontábil, Contabilidade para Médicos | Desenvolvedor Full Stack Sênior: sistema contábil, aplicativos e AWS |
-| 2020 até hoje | [Arquivex](https://arquivex.com) | Desenvolvedor Full Stack Sênior: GED, ponto eletrônico e estoque |
-| 2022 a 2023 | Bora Ticket Store | Plataforma de eventos, com Laravel, Vue.js e React Native |
-| 2019 a 2021 | Universidad Central del Paraguay | Sistema acadêmico, financeiro e EAD, com Laravel e Vue.js |
+### Doutor-IE, Inteligência Automotiva
+**Desenvolvedor Full Stack** | jan. 2024 até hoje | Florianópolis, SC
 
-**Formação:** Técnico em Informática, IFMS (2016 a 2019)
+- Desenvolvimento do Connect Mini, ferramenta de diagnóstico que lê parâmetros e códigos de falha do veículo em tempo real
+- Back-end em Laravel e Docker, com foco em desempenho e escalabilidade
+- Interfaces e aplicativos em Flutter
+- Modelo semântico em Python para relacionar e padronizar termos técnicos automotivos
+
+### Medcontábil, Contabilidade para Médicos
+**Desenvolvedor Full Stack Sênior** | jul. 2021 até hoje | Remoto
+
+- Evolução do sistema contábil, com novas funcionalidades, automações e refatoração de código legado
+- Integração com meios de pagamento (Iugu e Asaas) na web, no aplicativo e no back-end
+- Infraestrutura na AWS, cuidando de disponibilidade e custo
+- Aplicativos white-label em Flutter, publicados na Google Play e na App Store
+- CI/CD com GitHub Actions para builds, testes e deploy
+
+### Arquivex
+**Desenvolvedor Full Stack Sênior** | out. 2020 até hoje | [arquivex.com](https://arquivex.com)
+
+- Desenvolvimento do sistema desde a criação, com Laravel e Vue.js
+- Gestão eletrônica de documentos (GED) com OCR
+- Registro de ponto eletrônico
+- Controle de estoque físico de caixas e itens armazenados
+
+### Bora Ticket Store
+**Especialista de Tecnologia em Eventos** | out. 2022 a abr. 2023
+
+- Plataforma completa de eventos: criação, venda e validação de ingressos, com Laravel e Vue.js
+- Pagamentos por PIX e cartão com Pagar.me
+- Aplicativo em React Native para validar ingressos na portaria
+
+### Universidad Central del Paraguay
+**Programador de Sistemas** | dez. 2019 a mai. 2021 | Pedro Juan Caballero, Paraguai
+
+- Plataforma virtual e sistema acadêmico e financeiro, com Laravel e Vue.js
+- Módulos de provas e trabalhos online, entregues durante a pandemia
+- Integração do ponto biométrico com o sistema, usando C#
+
+### Wise Sistemas
+**Programador Júnior, freelance** | fev. 2020 a fev. 2021
+
+- Sistemas e integrações com Laravel e Vue.js
+
+## Formação
+
+Técnico em Informática, IFMS (2016 a 2019)
 
 ## Contato
 
