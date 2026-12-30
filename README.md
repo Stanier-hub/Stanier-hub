@@ -1,90 +1,63 @@
-# Olá, eu sou Stanier Alves Gomes Junior 👋
+![AutsteelTech: anos de código, multiplicados por IA](./capa.png)
 
-## Sobre Mim
+# Stanier Alves Gomes Junior
 
-Sou um **Programador Fullstack** com experiência em diversas tecnologias e frameworks. Minha paixão por programação me leva a explorar continuamente novas ferramentas e técnicas. Atualmente, trabalho com:
+**Desenvolvedor Full Stack e criador de um orquestrador de agentes de IA.**
 
-- **PHP & Laravel** para desenvolvimento back-end.
-- **Vue.js & Vuex** para criar interfaces de usuário modernas e responsivas.
-- **Flutter** para desenvolvimento de aplicativos móveis.
-- **Docker** para containerização e gerenciamento de ambientes.
-- **MySQL & PostgreSQL** para gerenciamento de banco de dados.
+Programo desde 2016, quando a ajuda era o Stack Overflow. Hoje desenvolvo sistemas web, aplicativos e infraestrutura, e uso IA para entregar com a mesma qualidade e mais velocidade.
 
-## Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/st%C3%A2nier-alves-gomes-junior-63841a199/)
 
-- **LinkedIn**: [Stanier Alves Gomes Junior](https://www.linkedin.com/in/stanier-alves-gomes-junior-63841a199/)
+## Orquestrador de IA
+
+Projeto próprio, em desenvolvimento há mais de um ano. Vários agentes trabalham na mesma demanda, cada um no seu papel:
+
+| Papel | O que faz |
+| --- | --- |
+| Investigador | Lê o código e levanta o contexto |
+| Implementador | Escreve a solução dentro dos padrões do projeto |
+| Revisor | Confere o trabalho, e nunca é quem escreveu |
+| QA | Abre o sistema e testa |
+
+Por trás disso: regras versionadas, contexto sob medida (RAG), grafo do código, controle de tokens e modelos diferentes para cada tipo de tarefa. O repositório é privado, mas gosto de conversar sobre como ele funciona.
+
+## O que já construí
+
+- **Contabilidade:** nota fiscal, impostos, financeiro e pagamentos
+- **Gestão de documentos (GED):** com leitura automática por OCR
+- **Diagnóstico automotivo:** leitura de parâmetros e falhas do veículo e acionamento de atuadores
+- **Venda de ingressos:** do site ao aplicativo que valida na portaria
+- **Aplicativos white-label:** vários apps publicados a partir de uma única base em Flutter
+- **Busca semântica:** reconhece termos técnicos parecidos, com Python e pgvector
 
 ## Tecnologias
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+**Back-end**<br>
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-## Objetivos Profissionais
+**Front-end e mobile**<br>
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-Estou sempre em busca de novos desafios e oportunidades para crescer como desenvolvedor. Se você tem um projeto interessante ou uma oportunidade de colaboração, sinta-se à vontade para entrar em contato!
+**Dados**<br>
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 
-## Experiência Profissional
+**Infraestrutura**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-## 🏢 Doutor-IE | Inteligência Automotiva  
-**🖥️ Programador de Software**  
-📅 *Jan 2024 - Presente*  
-📍 Florianópolis, Santa Catarina, Brasil  
+Na AWS: EC2, S3, RDS, Load Balancer, Lambda, CloudWatch e EventBridge.
 
-### ⚙️ Tecnologias Utilizadas:
-- **Back-end**: Desenvolvimento com **Laravel**, utilizando **Docker** para garantir escalabilidade e eficiência.
-- **Front-end**: Criação de interfaces de usuário com **Flutter**,  proporcionando uma experiência de usuário fluida e intuitiva.
+## Experiência
 
-## 🏢 Medcontábil | Serviços Contábeis para Médicos  
-**🖥️ Programador de Sistemas Sênior**  
-📅 *Jul 2021 - Presente*  
-📍 Maringá, Paraná, Brasil  
+| Período | Empresa | Atuação |
+| --- | --- | --- |
+| 2024 até hoje | Doutor-IE, Inteligência Automotiva | Desenvolvedor Full Stack, com Laravel, Flutter e Python |
+| 2021 até hoje | Medcontábil, Contabilidade para Médicos | Desenvolvedor Full Stack Sênior: sistema contábil, aplicativos e AWS |
+| 2020 até hoje | [Arquivex](https://arquivex.com) | Desenvolvedor Full Stack Sênior: GED, ponto eletrônico e estoque |
+| 2022 a 2023 | Bora Ticket Store | Plataforma de eventos, com Laravel, Vue.js e React Native |
+| 2019 a 2021 | Universidad Central del Paraguay | Sistema acadêmico, financeiro e EAD, com Laravel e Vue.js |
 
-### ⚙️ Tecnologias Utilizadas:
-- Desenvolvimento de um sistema de contabilidade completo, automatizando tarefas manuais com **Laravel** e **Docker**.
-- Infraestrutura hospedada na **AWS**, integrando **APIs de pagamento** e serviços bancários.
+**Formação:** Técnico em Informática, IFMS (2016 a 2019)
 
----
+## Contato
 
-## 🏢 Arquivex  
-**🖥️ Programador de Sistemas Sênior**  
-📅 *Out 2020 - Presente*  
-📍 Porteirinha, Minas Gerais, Brasil  
-🔗 [Arquivex.com](https://arquivex.com)
-
-### ⚙️ Tecnologias Utilizadas:
-- Desenvolvimento de um sistema de ponto eletrônico e gestão de arquivos usando **Laravel** e **Vue.js**.
-
----
-
-## 🏢 Bora Ticket Store  
-**🖥️ Especialista de Tecnologia em Eventos**  
-📅 *Out 2022 - Abr 2023*  
-📍 Mato Grosso do Sul, Brasil  
-
-### ⚙️ Tecnologias Utilizadas:
-- Desenvolvimento de um sistema completo de gestão de eventos, com integração do **Pagar.me** para processamento de pagamentos e validação de ingressos via aplicativo.
-
----
-
-## 🏢 Universidad Central del Paraguay  
-**🖥️ Programador de Sistemas**  
-📅 *Dez 2019 - Mai 2021*  
-📍 Pedro Juan Caballero, Paraguai  
-
-### ⚙️ Tecnologias Utilizadas:
-- Desenvolvimento da plataforma virtual da universidade, abrangendo módulos financeiros e acadêmicos, utilizando **Laravel** e **Vue.js**.
-
----
-
-### Competências
-- **Linguagens**: PHP, Dart, JavaScript
-- **Frameworks**: Laravel, Vue.js, Flutter
-- **Ferramentas**: Docker, AWS, Pagar.me, Scrum
-
----
-
+Se você é dev, ou se a sua empresa quer usar IA no dia a dia, vai ser um prazer trocar ideia pelo [LinkedIn](https://www.linkedin.com/in/st%C3%A2nier-alves-gomes-junior-63841a199/).
